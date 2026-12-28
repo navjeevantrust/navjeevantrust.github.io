@@ -4,7 +4,7 @@ Hope for a Better World
 
 Navjeevan Trust, Mundra – Kachchh, Gujarat, India
 
-Navjeevan Trust is a registered public trust established on 25 November 2025 in Mundra, Kachchh, Gujarat. The Trust works towards inclusive social development, focusing on education, healthcare, women’s empowerment, livelihood development, government welfare schemes and community welfare.
+Navjeevan Trust is a registered trust established on 25 November 2025 in Mundra, Kachchh, Gujarat. The Trust works towards inclusive social development, focusing on education, healthcare, women’s empowerment, livelihood development, government welfare schemes and community welfare.
 
 Official Website: https://navjeevantrust.github.io/
 
