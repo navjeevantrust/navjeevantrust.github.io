@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navjeevantrust.github.io/sitemap.xml
